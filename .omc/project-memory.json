@@ -106,21 +106,27 @@
   },
   "hotPaths": [
     {
+      "path": "app/[lang]/layout.tsx",
+      "accessCount": 5,
+      "lastAccessed": 1778234021174,
+      "type": "file"
+    },
+    {
       "path": "components/Header.tsx",
       "accessCount": 3,
       "lastAccessed": 1778233388094,
       "type": "file"
     },
     {
-      "path": "app/[lang]/layout.tsx",
-      "accessCount": 3,
-      "lastAccessed": 1778233433546,
-      "type": "file"
-    },
-    {
       "path": "lib/search.ts",
       "accessCount": 3,
       "lastAccessed": 1778233490809,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/template/[id]/page.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778234044017,
       "type": "file"
     },
     {
@@ -337,12 +343,6 @@
       "path": "components/TemplatePreview.tsx",
       "accessCount": 1,
       "lastAccessed": 1778233836680,
-      "type": "file"
-    },
-    {
-      "path": "app/[lang]/template/[id]/page.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233836849,
       "type": "file"
     },
     {

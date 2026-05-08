@@ -27,6 +27,29 @@ export async function generateStaticParams() {
   return params;
 }
 
+export async function generateMetadata({
+  params
+}: {
+  params: Promise<{ lang: string; id: string }>;
+}) {
+  const { lang, id } = await params;
+  const template = getTemplate(id, lang as SupportedLocale);
+
+  if (!template) {
+    return { title: 'Template Not Found' };
+  }
+
+  return {
+    title: template.name,
+    description: template.description,
+    openGraph: {
+      type: 'article',
+      title: template.name,
+      description: template.description
+    }
+  };
+}
+
 export default async function TemplatePage({ params, searchParams }: TemplatePageProps) {
   const { lang, id } = await params;
   const { locale: localeParam } = await searchParams;

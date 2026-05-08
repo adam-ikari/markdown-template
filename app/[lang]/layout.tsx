@@ -1,5 +1,5 @@
 import { NextIntlClientProvider } from 'next-intl';
-import { getMessages, setRequestLocale } from 'next-intl/server';
+import { getMessages, setRequestLocale, getTranslations } from 'next-intl/server';
 import { routing } from '@/lib/routing';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -7,6 +7,28 @@ import '@/app/globals.css';
 
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ lang: locale }));
+}
+
+export async function generateMetadata({
+  params
+}: {
+  params: Promise<{ lang: string }>;
+}) {
+  const { lang } = await params;
+  const t = await getTranslations({ locale: lang, namespace: 'site' });
+
+  return {
+    title: {
+      default: t('title'),
+      template: `%s | ${t('title')}`
+    },
+    description: t('description'),
+    openGraph: {
+      type: 'website',
+      locale: lang,
+      alternateLocale: ['en', 'zh', 'ja']
+    }
+  };
 }
 
 export default async function LangLayout({
