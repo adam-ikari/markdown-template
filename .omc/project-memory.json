@@ -278,6 +278,18 @@
       "accessCount": 1,
       "lastAccessed": 1778233244797,
       "type": "file"
+    },
+    {
+      "path": "components/Header.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233289204,
+      "type": "file"
+    },
+    {
+      "path": "components/Footer.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233289418,
+      "type": "file"
     }
   ],
   "userDirectives": []
