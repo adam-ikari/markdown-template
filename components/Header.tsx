@@ -1,6 +1,6 @@
 'use client';
 
-import { Link, usePathname, useRouter } from '@/routing';
+import { Link, usePathname, useRouter } from '@/lib/routing';
 import { useTranslations } from 'next-intl';
 import { Globe } from 'lucide-react';
 import { useState } from 'react';

@@ -1,13 +1,13 @@
-import FlexSearch from 'flexsearch';
+import { Index } from 'flexsearch';
 import { TemplateSummary, SupportedLocale } from '@/types/template';
 import { getAllTemplates } from './templates';
 
-let searchIndex: FlexSearch.Index | null = null;
+let searchIndex: Index | null = null;
 let templateMap: Map<number, TemplateSummary> = new Map();
 
 export function buildSearchIndex(locale: SupportedLocale): void {
   const templates = getAllTemplates(locale);
-  searchIndex = new FlexSearch.Index({
+  searchIndex = new Index({
     tokenize: 'forward',
     cache: 100
   });
@@ -34,7 +34,7 @@ export function searchTemplates(query: string, locale: SupportedLocale): Templat
   return results.map(index => templateMap.get(index)).filter((t): t is TemplateSummary => t !== undefined);
 }
 
-export function getSearchIndex(locale: SupportedLocale): { index: FlexSearch.Index; map: Map<number, TemplateSummary> } {
+export function getSearchIndex(locale: SupportedLocale): { index: Index; map: Map<number, TemplateSummary> } {
   if (!searchIndex) {
     buildSearchIndex(locale);
   }

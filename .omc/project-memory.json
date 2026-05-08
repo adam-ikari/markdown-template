@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "npm run build 2>&1 | head -50",
+    "buildCommand": "npm run build 2>&1 | tail -30",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -105,6 +105,24 @@
     }
   },
   "hotPaths": [
+    {
+      "path": "components/Header.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778233388094,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/layout.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778233433546,
+      "type": "file"
+    },
+    {
+      "path": "lib/search.ts",
+      "accessCount": 3,
+      "lastAccessed": 1778233490809,
+      "type": "file"
+    },
     {
       "path": "app/globals.css",
       "accessCount": 2,
@@ -274,21 +292,15 @@
       "type": "file"
     },
     {
-      "path": "lib/search.ts",
-      "accessCount": 1,
-      "lastAccessed": 1778233244797,
-      "type": "file"
-    },
-    {
-      "path": "components/Header.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233289204,
-      "type": "file"
-    },
-    {
       "path": "components/Footer.tsx",
       "accessCount": 1,
       "lastAccessed": 1778233289418,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/page.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233356560,
       "type": "file"
     }
   ],
