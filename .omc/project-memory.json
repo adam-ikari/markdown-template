@@ -188,6 +188,78 @@
       "accessCount": 1,
       "lastAccessed": 1778232892998,
       "type": "file"
+    },
+    {
+      "path": "content/templates/todo-simple/meta.json",
+      "accessCount": 1,
+      "lastAccessed": 1778233000741,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/todo-simple/en.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233000922,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/todo-simple/zh.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233001085,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/todo-simple/ja.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233001273,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/meeting-notes/meta.json",
+      "accessCount": 1,
+      "lastAccessed": 1778233088542,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/meeting-notes/en.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233088715,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/meeting-notes/zh.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233088887,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/meeting-notes/ja.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233089062,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/project-plan/meta.json",
+      "accessCount": 1,
+      "lastAccessed": 1778233127796,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/project-plan/en.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233127964,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/project-plan/zh.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233128135,
+      "type": "file"
+    },
+    {
+      "path": "content/templates/project-plan/ja.md",
+      "accessCount": 1,
+      "lastAccessed": 1778233128301,
+      "type": "file"
     }
   ],
   "userDirectives": []

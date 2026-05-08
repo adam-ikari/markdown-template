@@ -1,0 +1,16 @@
+{
+  "id": "meeting-notes",
+  "name": {
+    "en": "Meeting Notes",
+    "zh": "会议记录",
+    "ja": "会議メモ"
+  },
+  "description": {
+    "en": "A structured meeting notes template with agenda and action items",
+    "zh": "结构化的会议记录模板，包含议程和行动项",
+    "ja": "アジェンダとアクションアイテムを含む会議メモテンプレート"
+  },
+  "tags": ["meeting", "notes", "business"],
+  "author": "admin",
+  "createdAt": "2024-01-15"
+}

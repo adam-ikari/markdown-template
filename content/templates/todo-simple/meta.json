@@ -1,0 +1,16 @@
+{
+  "id": "todo-simple",
+  "name": {
+    "en": "Simple Todo List",
+    "zh": "简单待办清单",
+    "ja": "シンプルなToDoリスト"
+  },
+  "description": {
+    "en": "A clean and simple todo list template for daily task management",
+    "zh": "简洁的待办清单模板，适合日常任务管理",
+    "ja": "シンプルで使いやすいToDoリストテンプレート"
+  },
+  "tags": ["todo", "productivity", "simple"],
+  "author": "admin",
+  "createdAt": "2024-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "project-plan",
+  "name": {
+    "en": "Project Plan",
+    "zh": "项目计划",
+    "ja": "プロジェクト計画"
+  },
+  "description": {
+    "en": "A comprehensive project plan template with milestones and timeline",
+    "zh": "完整的项目计划模板，包含里程碑和时间线",
+    "ja": "マイルストーンとタイムラインを含むプロジェクト計画テンプレート"
+  },
+  "tags": ["project", "planning", "business"],
+  "author": "admin",
+  "createdAt": "2024-02-01"
+}
