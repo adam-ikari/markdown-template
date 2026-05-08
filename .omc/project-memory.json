@@ -260,6 +260,18 @@
       "accessCount": 1,
       "lastAccessed": 1778233128301,
       "type": "file"
+    },
+    {
+      "path": "types/template.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778233194796,
+      "type": "file"
+    },
+    {
+      "path": "lib/templates.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778233194963,
+      "type": "file"
     }
   ],
   "userDirectives": []
