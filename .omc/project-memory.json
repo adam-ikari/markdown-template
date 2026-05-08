@@ -344,6 +344,12 @@
       "accessCount": 1,
       "lastAccessed": 1778233836849,
       "type": "file"
+    },
+    {
+      "path": "app/[lang]/tags/[tag]/page.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233922089,
+      "type": "file"
     }
   ],
   "userDirectives": []
