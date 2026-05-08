@@ -3,7 +3,7 @@ import { TemplateSummary, SupportedLocale } from '@/types/template';
 import { getAllTemplates } from './templates';
 
 let searchIndex: Index | null = null;
-let templateMap: Map<number, TemplateSummary> = new Map();
+const templateMap: Map<number, TemplateSummary> = new Map();
 
 export function buildSearchIndex(locale: SupportedLocale): void {
   const templates = getAllTemplates(locale);

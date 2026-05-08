@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "npm run build 2>&1 | tail -40",
+    "buildCommand": "npm run lint 2>&1 && npm run build 2>&1 | tail -30",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -106,9 +106,39 @@
   },
   "hotPaths": [
     {
+      "path": "app/[lang]/template/[id]/page.tsx",
+      "accessCount": 6,
+      "lastAccessed": 1778234280895,
+      "type": "file"
+    },
+    {
       "path": "app/[lang]/layout.tsx",
       "accessCount": 5,
       "lastAccessed": 1778234021174,
+      "type": "file"
+    },
+    {
+      "path": "lib/search.ts",
+      "accessCount": 5,
+      "lastAccessed": 1778234143199,
+      "type": "file"
+    },
+    {
+      "path": "components/SearchBar.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778234131028,
+      "type": "file"
+    },
+    {
+      "path": "components/TagFilter.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778234195050,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/page.tsx",
+      "accessCount": 4,
+      "lastAccessed": 1778234220881,
       "type": "file"
     },
     {
@@ -118,15 +148,33 @@
       "type": "file"
     },
     {
-      "path": "lib/search.ts",
+      "path": "lib/i18n.ts",
       "accessCount": 3,
-      "lastAccessed": 1778233490809,
+      "lastAccessed": 1778234143038,
       "type": "file"
     },
     {
-      "path": "app/[lang]/template/[id]/page.tsx",
+      "path": "components/Pagination.tsx",
       "accessCount": 3,
-      "lastAccessed": 1778234044017,
+      "lastAccessed": 1778234194718,
+      "type": "file"
+    },
+    {
+      "path": "components/TemplateCard.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778234195216,
+      "type": "file"
+    },
+    {
+      "path": "components/TemplatePreview.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778234195387,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/tags/[tag]/page.tsx",
+      "accessCount": 3,
+      "lastAccessed": 1778234315938,
       "type": "file"
     },
     {
@@ -139,12 +187,6 @@
       "path": "next.config.ts",
       "accessCount": 2,
       "lastAccessed": 1778232921953,
-      "type": "file"
-    },
-    {
-      "path": "app/[lang]/page.tsx",
-      "accessCount": 2,
-      "lastAccessed": 1778233706612,
       "type": "file"
     },
     {
@@ -199,12 +241,6 @@
       "path": "messages/ja.json",
       "accessCount": 1,
       "lastAccessed": 1778232878684,
-      "type": "file"
-    },
-    {
-      "path": "lib/i18n.ts",
-      "accessCount": 1,
-      "lastAccessed": 1778232892644,
       "type": "file"
     },
     {
@@ -310,45 +346,9 @@
       "type": "file"
     },
     {
-      "path": "components/TemplateCard.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233564462,
-      "type": "file"
-    },
-    {
-      "path": "components/SearchBar.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233602329,
-      "type": "file"
-    },
-    {
-      "path": "components/TagFilter.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233602518,
-      "type": "file"
-    },
-    {
-      "path": "components/Pagination.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233602697,
-      "type": "file"
-    },
-    {
       "path": "components/DownloadButton.tsx",
       "accessCount": 1,
       "lastAccessed": 1778233836503,
-      "type": "file"
-    },
-    {
-      "path": "components/TemplatePreview.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233836680,
-      "type": "file"
-    },
-    {
-      "path": "app/[lang]/tags/[tag]/page.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233922089,
       "type": "file"
     }
   ],

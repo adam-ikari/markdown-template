@@ -75,7 +75,6 @@ export default async function TagPage({ params }: TagPageProps) {
           <TemplateCard
             key={template.id}
             template={template}
-            locale={lang}
           />
         ))}
       </div>

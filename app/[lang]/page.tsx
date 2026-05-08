@@ -69,7 +69,6 @@ export default async function HomePage({ params, searchParams }: HomePageProps) 
               <TemplateCard
                 key={template.id}
                 template={template}
-                locale={lang}
               />
             ))}
           </div>

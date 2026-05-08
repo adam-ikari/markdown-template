@@ -127,7 +127,6 @@ export default async function TemplatePage({ params, searchParams }: TemplatePag
       <div className="mb-12">
         <TemplatePreview
           content={currentContent}
-          templateId={template.id}
           availableLocales={template.availableLocales}
           currentLocale={currentLocale}
           onLocaleChange={() => {}}
@@ -145,7 +144,6 @@ export default async function TemplatePage({ params, searchParams }: TemplatePag
               <TemplateCard
                 key={relatedTemplate.id}
                 template={relatedTemplate}
-                locale={lang}
               />
             ))}
           </div>

@@ -9,14 +9,12 @@ interface PaginationProps {
   currentPage: number;
   totalPages: number;
   searchQuery?: string;
-  selectedTag?: string;
 }
 
 export default function Pagination({
   currentPage,
   totalPages,
-  searchQuery,
-  selectedTag
+  searchQuery
 }: PaginationProps) {
   const t = useTranslations('pagination');
   const router = useRouter();

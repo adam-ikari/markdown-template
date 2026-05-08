@@ -3,7 +3,7 @@
 import { useTranslations } from 'next-intl';
 import { Input } from '@/components/ui/input';
 import { Search, X } from 'lucide-react';
-import { useState, useEffect } from 'react';
+import { useState } from 'react';
 import { useRouter, usePathname } from '@/lib/routing';
 
 interface SearchBarProps {
@@ -16,10 +16,6 @@ export default function SearchBar({ initialValue = '', onSearch }: SearchBarProp
   const router = useRouter();
   const pathname = usePathname();
   const [query, setQuery] = useState(initialValue);
-
-  useEffect(() => {
-    setQuery(initialValue);
-  }, [initialValue]);
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();

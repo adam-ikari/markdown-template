@@ -14,7 +14,6 @@ import { SupportedLocale } from '@/types/template';
 
 interface TemplatePreviewProps {
   content: string;
-  templateId: string;
   availableLocales: SupportedLocale[];
   currentLocale: SupportedLocale;
   onLocaleChange: (locale: SupportedLocale) => void;
@@ -28,7 +27,6 @@ const localeNames: Record<SupportedLocale, string> = {
 
 export default function TemplatePreview({
   content,
-  templateId,
   availableLocales,
   currentLocale,
   onLocaleChange

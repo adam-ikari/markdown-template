@@ -1,7 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
-import { Link, usePathname } from '@/lib/routing';
+import { Link } from '@/lib/routing';
 import { Badge } from '@/components/ui/badge';
 
 interface TagFilterProps {
@@ -11,7 +11,6 @@ interface TagFilterProps {
 
 export default function TagFilter({ tags, selectedTag }: TagFilterProps) {
   const t = useTranslations('tags');
-  const pathname = usePathname();
 
   return (
     <div className="flex flex-wrap items-center gap-2">

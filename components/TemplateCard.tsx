@@ -9,10 +9,9 @@ import { FileText, Download } from 'lucide-react';
 
 interface TemplateCardProps {
   template: TemplateSummary;
-  locale: string;
 }
 
-export default function TemplateCard({ template, locale }: TemplateCardProps) {
+export default function TemplateCard({ template }: TemplateCardProps) {
   const t = useTranslations('template');
 
   return (
