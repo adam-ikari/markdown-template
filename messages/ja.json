@@ -1,0 +1,37 @@
+{
+  "site": {
+    "title": "Markdownテンプレート",
+    "description": "効率的なドキュメント作成のためのMarkdownテンプレート集"
+  },
+  "nav": {
+    "home": "ホーム",
+    "tags": "タグ"
+  },
+  "search": {
+    "placeholder": "テンプレートを検索...",
+    "noResults": "テンプレートが見つかりません"
+  },
+  "template": {
+    "preview": "プレビュー",
+    "download": "ダウンロード",
+    "copyCode": "コードをコピー",
+    "copied": "コピーしました！",
+    "sourceCode": "ソースコード",
+    "renderedPreview": "プレビュー",
+    "relatedTemplates": "関連テンプレート",
+    "language": "言語"
+  },
+  "tags": {
+    "all": "すべて",
+    "popular": "人気のタグ"
+  },
+  "pagination": {
+    "previous": "前へ",
+    "next": "次へ",
+    "page": "{current}ページ / {total}ページ"
+  },
+  "footer": {
+    "about": "AI時代において、Markdownはドキュメント形式の首选となっています。高品質なMarkdownテンプレートは、より効率的にMarkdownを使用するのに役立ちます。",
+    "copyright": "© 2026 Markdownテンプレート. All rights reserved."
+  }
+}

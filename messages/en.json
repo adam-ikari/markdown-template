@@ -1,0 +1,37 @@
+{
+  "site": {
+    "title": "Markdown Templates",
+    "description": "A collection of Markdown templates for better documentation"
+  },
+  "nav": {
+    "home": "Home",
+    "tags": "Tags"
+  },
+  "search": {
+    "placeholder": "Search templates...",
+    "noResults": "No templates found"
+  },
+  "template": {
+    "preview": "Preview",
+    "download": "Download",
+    "copyCode": "Copy Code",
+    "copied": "Copied!",
+    "sourceCode": "Source Code",
+    "renderedPreview": "Rendered Preview",
+    "relatedTemplates": "Related Templates",
+    "language": "Language"
+  },
+  "tags": {
+    "all": "All",
+    "popular": "Popular Tags"
+  },
+  "pagination": {
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {current} of {total}"
+  },
+  "footer": {
+    "about": "In the AI era, Markdown has become the preferred format for documentation. Quality Markdown templates help you work more efficiently.",
+    "copyright": "© 2026 Markdown Templates. All rights reserved."
+  }
+}

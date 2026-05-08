@@ -1,0 +1,37 @@
+{
+  "site": {
+    "title": "Markdown 模板库",
+    "description": "精选 Markdown 模板集合，助力高效文档编写"
+  },
+  "nav": {
+    "home": "首页",
+    "tags": "标签"
+  },
+  "search": {
+    "placeholder": "搜索模板...",
+    "noResults": "未找到相关模板"
+  },
+  "template": {
+    "preview": "预览",
+    "download": "下载",
+    "copyCode": "复制代码",
+    "copied": "已复制！",
+    "sourceCode": "源码",
+    "renderedPreview": "渲染预览",
+    "relatedTemplates": "相关模板",
+    "language": "语言"
+  },
+  "tags": {
+    "all": "全部",
+    "popular": "热门标签"
+  },
+  "pagination": {
+    "previous": "上一页",
+    "next": "下一页",
+    "page": "第 {current} 页，共 {total} 页"
+  },
+  "footer": {
+    "about": "在 AI 时代，Markdown 已成为文档格式的首选。优质的 Markdown 模板可以帮助用户更高效地使用 Markdown，快速创建结构清晰的文档。",
+    "copyright": "© 2026 Markdown 模板库. 保留所有权利."
+  }
+}

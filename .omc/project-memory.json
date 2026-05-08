@@ -112,6 +112,12 @@
       "type": "file"
     },
     {
+      "path": "next.config.ts",
+      "accessCount": 2,
+      "lastAccessed": 1778232921953,
+      "type": "file"
+    },
+    {
       "path": "lib/utils.ts",
       "accessCount": 1,
       "lastAccessed": 1778232599628,
@@ -145,6 +151,42 @@
       "path": "components/ui/tabs.tsx",
       "accessCount": 1,
       "lastAccessed": 1778232685300,
+      "type": "file"
+    },
+    {
+      "path": "messages/en.json",
+      "accessCount": 1,
+      "lastAccessed": 1778232878343,
+      "type": "file"
+    },
+    {
+      "path": "messages/zh.json",
+      "accessCount": 1,
+      "lastAccessed": 1778232878523,
+      "type": "file"
+    },
+    {
+      "path": "messages/ja.json",
+      "accessCount": 1,
+      "lastAccessed": 1778232878684,
+      "type": "file"
+    },
+    {
+      "path": "lib/i18n.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778232892644,
+      "type": "file"
+    },
+    {
+      "path": "lib/routing.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778232892820,
+      "type": "file"
+    },
+    {
+      "path": "middleware.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778232892998,
       "type": "file"
     }
   ],
