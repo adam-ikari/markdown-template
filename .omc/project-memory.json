@@ -42,7 +42,7 @@
     "runtime": null
   },
   "build": {
-    "buildCommand": "npm run build 2>&1 | tail -30",
+    "buildCommand": "npm run build 2>&1 | tail -40",
     "testCommand": null,
     "lintCommand": "npm run lint",
     "devCommand": "npm run dev",
@@ -325,6 +325,24 @@
       "path": "components/Pagination.tsx",
       "accessCount": 1,
       "lastAccessed": 1778233602697,
+      "type": "file"
+    },
+    {
+      "path": "components/DownloadButton.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233836503,
+      "type": "file"
+    },
+    {
+      "path": "components/TemplatePreview.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233836680,
+      "type": "file"
+    },
+    {
+      "path": "app/[lang]/template/[id]/page.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233836849,
       "type": "file"
     }
   ],
