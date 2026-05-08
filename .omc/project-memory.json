@@ -302,6 +302,30 @@
       "accessCount": 1,
       "lastAccessed": 1778233356560,
       "type": "file"
+    },
+    {
+      "path": "components/TemplateCard.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233564462,
+      "type": "file"
+    },
+    {
+      "path": "components/SearchBar.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233602329,
+      "type": "file"
+    },
+    {
+      "path": "components/TagFilter.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233602518,
+      "type": "file"
+    },
+    {
+      "path": "components/Pagination.tsx",
+      "accessCount": 1,
+      "lastAccessed": 1778233602697,
+      "type": "file"
     }
   ],
   "userDirectives": []
