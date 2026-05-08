@@ -136,6 +136,12 @@
       "type": "file"
     },
     {
+      "path": "app/[lang]/page.tsx",
+      "accessCount": 2,
+      "lastAccessed": 1778233706612,
+      "type": "file"
+    },
+    {
       "path": "lib/utils.ts",
       "accessCount": 1,
       "lastAccessed": 1778232599628,
@@ -295,12 +301,6 @@
       "path": "components/Footer.tsx",
       "accessCount": 1,
       "lastAccessed": 1778233289418,
-      "type": "file"
-    },
-    {
-      "path": "app/[lang]/page.tsx",
-      "accessCount": 1,
-      "lastAccessed": 1778233356560,
       "type": "file"
     },
     {
