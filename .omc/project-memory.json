@@ -272,6 +272,12 @@
       "accessCount": 1,
       "lastAccessed": 1778233194963,
       "type": "file"
+    },
+    {
+      "path": "lib/search.ts",
+      "accessCount": 1,
+      "lastAccessed": 1778233244797,
+      "type": "file"
     }
   ],
   "userDirectives": []
